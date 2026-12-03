@@ -560,7 +560,7 @@ body.cmdmode .app{position:relative;z-index:1}
 body.cmdmode header.top{border-color:var(--c-line)}
 body.cmdmode header.top h1,body.cmdmode header.top .sum{color:var(--c-ink)}
 body.cmdmode header.top .sum{color:var(--c-dim)}
-body.cmdmode header .btn,body.cmdmode .zonesel{background:var(--c-glass);color:var(--c-ink);border:1px solid var(--c-line);backdrop-filter:blur(10px)}
+body.cmdmode header .btn,body.cmdmode .zonesel{background:var(--c-glass);color:var(--c-ink);border:1px solid var(--c-line)}
 body.cmdmode .tabs{border-color:var(--c-line);background:transparent}
 body.cmdmode .tabs button{color:var(--c-dim);background:transparent;border-color:transparent}
 body.cmdmode .tabs button[aria-selected="true"]{color:var(--c-ink);background:var(--c-glass);border-color:var(--c-line);box-shadow:inset 0 -2px 0 var(--c-fire)}
@@ -579,7 +579,7 @@ body.cmdmode .tabs button[aria-selected="true"]{color:var(--c-ink);background:va
 .cmd-clock span{color:var(--c-dim);font-size:14px}
 /* KPIs */
 .cmd-kpis{display:grid;grid-template-columns:1.7fr repeat(4,1fr) 1.3fr;gap:14px}
-.cmd-kpis .k{position:relative;overflow:hidden;background:var(--c-glass);border:1px solid var(--c-line);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;backdrop-filter:blur(14px)}
+.cmd-kpis .k{position:relative;overflow:hidden;background:var(--c-glass);border:1px solid var(--c-line);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
 .cmd-kpis .k::after{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(160,210,255,.6),transparent)}
 .cmd-kpis .k>b,.cmd-kpis .k>.cnt{font:600 46px/1 'Overpass Mono',monospace;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
 .cmd-kpis .k span{color:var(--c-dim);font-size:14px}
@@ -601,7 +601,7 @@ body.cmdmode .tabs button[aria-selected="true"]{color:var(--c-ink);background:va
 .ring.sm>div{width:calc(100% - 10px);height:calc(100% - 10px);padding-top:21px}
 .ring.sm b{font-size:18px}
 /* attention */
-.cmd-alert{border:1px solid rgba(255,59,78,.55);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,59,78,.12),rgba(16,26,44,.6));box-shadow:0 0 0 1px rgba(255,59,78,.15),0 0 60px rgba(255,59,78,.18);backdrop-filter:blur(14px);animation:cmdGlow 2.6s ease-in-out infinite}
+.cmd-alert{border:1px solid rgba(255,59,78,.55);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,59,78,.12),rgba(16,26,44,.6));box-shadow:0 0 0 1px rgba(255,59,78,.15),0 0 60px rgba(255,59,78,.18);animation:cmdGlow 2.6s ease-in-out infinite}
 .cmd-alert-h{display:flex;align-items:center;gap:12px;padding:14px 20px;font:700 13px 'Overpass Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#ffd5da;border-bottom:1px solid rgba(255,59,78,.3)}
 .cmd-alert-h b{margin-left:auto;background:var(--c-red);color:#fff!important;border-radius:99px;padding:3px 11px;letter-spacing:0;box-shadow:0 0 18px var(--c-red)}
 .siren{width:10px;height:10px;border-radius:50%;background:var(--c-red);box-shadow:0 0 0 0 rgba(255,59,78,.8);animation:cmdPingR 1.2s infinite}
@@ -616,7 +616,7 @@ body.cmdmode .tabs button[aria-selected="true"]{color:var(--c-ink);background:va
 .okdot{width:10px;height:10px;border-radius:50%;background:var(--c-ok);box-shadow:0 0 14px var(--c-ok)}
 /* zones */
 .cmd-zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;align-items:start}
-.cz{position:relative;background:var(--c-glass);border:1px solid var(--c-line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:14px;backdrop-filter:blur(14px);transition:transform .25s,border-color .25s}
+.cz{position:relative;background:var(--c-glass);border:1px solid var(--c-line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,border-color .25s}
 .cz:hover{transform:translateY(-3px);border-color:rgba(106,216,255,.4)}
 .cz.hot{border-color:rgba(255,106,26,.45);box-shadow:0 20px 60px -30px rgba(255,106,26,.6)}
 .cz.hot::before{content:"";position:absolute;inset:-1px;border-radius:20px;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,var(--c-fire) 85%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:cmdOrbit 4s linear infinite;pointer-events:none}
@@ -669,18 +669,18 @@ body.cmdmode .tabs button[aria-selected="true"]{color:var(--c-ink);background:va
 .cmd.intro .cmd-arow{animation:cmdSlide .5s both;animation-delay:calc(var(--i)*70ms)}
 .cmd.intro .cz{animation:cmdRise .7s both;animation-delay:calc(var(--i)*90ms + 150ms)}
 .cmd.intro .ring{animation:cmdSpin 1.2s cubic-bezier(.2,.8,.2,1) both}
-body.cmdmode header.top{background:rgba(4,7,13,.72)!important;backdrop-filter:blur(14px);box-shadow:none}
+body.cmdmode header.top{background:rgba(4,7,13,.72)!important;box-shadow:none}
 body.cmdmode header.top h1{color:#fff!important}
 body.cmdmode .zonesel option{background:#0b1322;color:#e8f1ff}
 /* ---- dark command look for every manager screen ---- */
 body.cmdmode{--bg:#04070d;--surface:#0c1526;--sunk:#08101d;--ink:#e8f1ff;--muted:#8a9ab4;--line:#1c2a42;--accent:#ff6a1a;--accent-ink:#fff;--hazard:#ff4d5e;--pile:#6ad8ff;--ok:#3cf5a0;--ok-bg:rgba(60,245,160,.09);--sel:#ffd43b}
 html:has(body.cmdmode){background:#04070d}
-body.cmdmode .panel{background:rgba(12,21,38,.78);border-color:var(--c-line);backdrop-filter:blur(14px)}
+body.cmdmode .panel{background:rgba(12,21,38,.78);border-color:var(--c-line)}
 body.cmdmode .btn{border-color:var(--c-line)}
-body.cmdmode .mtabs{background:rgba(6,11,20,.88)!important;backdrop-filter:blur(16px);border-color:var(--c-line)!important}
+body.cmdmode .mtabs{background:rgba(6,11,20,.88)!important;border-color:var(--c-line)!important}
 body.cmdmode .mtabs button[aria-selected="true"]{background:linear-gradient(135deg,#ff6a1a,#ff3d6e)!important;color:#fff!important;box-shadow:0 0 22px rgba(255,106,26,.45)}
 body.cmdmode .mtabs button{color:var(--c-dim)}
-body.cmdmode .actbar{background:rgba(10,18,32,.94);border:1px solid var(--c-line);backdrop-filter:blur(16px);box-shadow:0 10px 40px rgba(0,0,0,.6)}
+body.cmdmode .actbar{background:rgba(10,18,32,.94);border:1px solid var(--c-line);box-shadow:0 10px 40px rgba(0,0,0,.6)}
 body.cmdmode a{color:var(--c-ice)}
 .themebtn{min-width:40px;font-size:17px}
 /* zone command screen */
@@ -691,7 +691,7 @@ body.cmdmode a{color:var(--c-ice)}
 .cmd-kpis.zk .k-ring{grid-column:auto}
 .zgrid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
 .zcol-a,.zcol-b{display:flex;flex-direction:column;gap:16px;min-width:0}
-.cbox{background:var(--c-glass);border:1px solid var(--c-line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:12px;backdrop-filter:blur(14px)}
+.cbox{background:var(--c-glass);border:1px solid var(--c-line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:12px}
 .cbox .sbar{border-radius:14px;box-shadow:0 0 40px -10px rgba(255,106,26,.7)}
 .cbox .sbar.off{background:rgba(255,255,255,.04);border:1px dashed var(--c-line);box-shadow:none}
 .cbox .dline{color:var(--c-dim)}
@@ -769,6 +769,11 @@ body.cmdmode .tchip.t4,body.cmdmode .tchip.t5{background:rgba(60,245,160,.14);co
 .spin{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite;vertical-align:-2px;margin-right:6px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .tmem{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 3px}.tmem span{font-size:11px;padding:1px 7px;border-radius:9px;background:rgba(127,127,127,.18);opacity:.7}.tmem span.on{background:#2B8A3E;color:#fff;opacity:1}
+
+/* taps: no browser double-tap wait, and the button reacts the moment it's touched */
+button,a,select,label,[data-act]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:not(:disabled):active,[data-act]:not(:disabled):active{transform:scale(.97);filter:brightness(1.15);transition:none}
+button,[data-act]{transition:transform .08s ease-out,filter .08s ease-out}
 </style></head><body>
 <div id="app" class="app"><div class="placeholder">Loading…</div></div>
 <script>(function(){
@@ -1160,7 +1165,7 @@ function opt(mut,run,ok){
   var snap=mgr.d?JSON.stringify(mgr.d):null;mgr.pending=(mgr.pending||0)+1;
   try{if(mgr.d)mut(mgr.d)}catch(e){}
   render();if(ok)toast(ok);
-  return run().then(function(d){mgr.pending--;if(d&&d.zoneInfo){mgr.d=d;render()}},function(e){mgr.pending--;if(snap){mgr.d=JSON.parse(snap);render()}toast('Didn’t save: '+(e&&e.message||e))});
+  return run().then(function(d){mgr.pending--;if(d&&d.zoneInfo&&!mgr.pending){mgr.d=d;render()}},function(e){mgr.pending--;if(snap){mgr.d=JSON.parse(snap);render()}toast('Didn’t save: '+(e&&e.message||e))});
 }
 function zinfo(d){return (d.zoneInfo||[]).filter(function(z){return z.name===d.zone})[0]||{}}
 function mgrKey(){return 'snow.mgrd.'+(zv()||'all')}
@@ -1280,15 +1285,16 @@ function cmdCount(){
   document.querySelectorAll('.cmd .cnt').forEach(function(el){var a=+el.dataset.from,b=+el.dataset.to;if(a===b)return;var t0=performance.now();
     (function f(t){var k=Math.min(1,(t-t0)/900),e=1-Math.pow(1-k,3);el.textContent=Math.round(a+(b-a)*e);if(k<1)requestAnimationFrame(f)})(t0)});
 }
-var snow={c:null,on:false};
+var snow={c:null,on:false,tap:0};
+document.addEventListener('pointerdown',function(){snow.tap=Date.now()},true);
 function snowFx(on){
   if(on===snow.on)return;snow.on=on;
   if(!on){if(snow.c){snow.c.remove();snow.c=null}return}
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var c=document.createElement('canvas');c.className='cmd-snow';document.body.appendChild(c);snow.c=c;var x=c.getContext('2d'),F=[],W,H,R=window.devicePixelRatio||1;
+  var c=document.createElement('canvas');c.className='cmd-snow';document.body.appendChild(c);snow.c=c;var x=c.getContext('2d'),F=[],W,H,R=1,last=0;   // light: 1x pixels, 30 frames a second, pauses while you tap
   function size(){W=c.width=innerWidth*R;H=c.height=innerHeight*R}size();addEventListener('resize',size);
-  for(var i=0;i<140;i++)F.push({x:Math.random(),y:Math.random(),r:.5+Math.random()*1.8,s:.15+Math.random()*.5,w:Math.random()*6.28});
-  (function f(){if(!snow.on||snow.c!==c)return;x.clearRect(0,0,W,H);F.forEach(function(p){p.y+=p.s/H*R*2.2;p.w+=.01;p.x+=Math.sin(p.w)*.0003;if(p.y>1){p.y=-.02;p.x=Math.random()}x.beginPath();x.arc(p.x*W,p.y*H,p.r*R,0,6.28);x.fillStyle='rgba(200,225,255,'+(.25+p.r*.2)+')';x.fill()});requestAnimationFrame(f)})();
+  for(var i=0;i<90;i++)F.push({x:Math.random(),y:Math.random(),r:.5+Math.random()*1.8,s:.15+Math.random()*.5,w:Math.random()*6.28});
+  (function f(t){if(!snow.on||snow.c!==c)return;if(t-last<33||Date.now()-snow.tap<700){requestAnimationFrame(f);return}last=t;x.clearRect(0,0,W,H);F.forEach(function(p){p.y+=p.s/H*R*4.4;p.w+=.02;p.x+=Math.sin(p.w)*.0006;if(p.y>1){p.y=-.02;p.x=Math.random()}x.beginPath();x.arc(p.x*W,p.y*H,p.r*R,0,6.28);x.fillStyle='rgba(200,225,255,'+(.25+p.r*.2)+')';x.fill()});requestAnimationFrame(f)})();
 }
 function stormHTML(d){
   var st=d.storm,h='<div class="lc" style="background:var(--surface);border-width:2px;border-color:'+(st?'var(--accent)':'var(--line)')+'"><div class="meta" style="text-transform:uppercase;letter-spacing:.06em;font-weight:700">'+esc(d.zone)+'</div>';
@@ -1653,7 +1659,7 @@ function cur(){if(ui.mode==='mgr')return mgr.editing;return ui.sel?siteById(ui.s
 function render(){
   if(rd)return;
   var y=window.scrollY,ps=document.querySelector('.photo-scroll'),pl=ps?ps.scrollLeft:0,pt=ps?ps.scrollTop:0,pz=ui._pz;ui._pz=ui.zoom;
-  var fid=document.activeElement&&document.activeElement.id,fs=null;try{fs=fid&&document.activeElement.selectionStart}catch(e){}
+  var fid=document.activeElement&&document.activeElement.id,fs=null,fv=null;try{fs=fid&&document.activeElement.selectionStart;if(fid&&/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName))fv=document.activeElement.value}catch(e){}
   var h='';
   if(ui.mode==='pick')h=pickHTML();
   else if(ui.mode==='crew-pin')h=pinHTML();
@@ -1665,7 +1671,7 @@ function render(){
   var cmdFx=!!document.querySelector('.cmd'),cmdOn=cmdFx||cmdDark();document.body.classList.toggle('cmdmode',cmdOn);snowFx(cmdFx);if(cmdFx){cmdTick();cmdCount()}
   window.scrollTo(0,y);applyFit();
   var ns=document.querySelector('.photo-scroll');if(ns&&ps&&pz===ui.zoom){ns.scrollLeft=pl;ns.scrollTop=pt}
-  if(fid){var el=document.getElementById(fid);if(el&&el.focus){el.focus();try{if(fs!=null)el.setSelectionRange(fs,fs)}catch(e){}}}
+  if(fid){var el=document.getElementById(fid);if(el&&el.focus){if(fv&&!el.value&&el.type!=='file')el.value=fv;el.focus();try{if(fs!=null)el.setSelectionRange(fs,fs)}catch(e){}}}
 }
 setInterval(function(){
   if(document.body.classList.contains('cmdmode'))cmdTick();
@@ -1697,12 +1703,12 @@ function setPhoto(file){
   compress(file).then(function(d){s._img=d;s._newImg=true;mgr.dirty=true;render();toast('Photo added. Save the site to keep it.')},function(){toast('Could not read that image.')});
 }
 function saveSite(){
-  var s=mgr.editing;if(!s||mgr.saving)return;mgr.saving=true;render();
+  var s=mgr.editing;if(!s)return;mgr.dirty=false;mgr.pending=(mgr.pending||0)+1;render();toast('Saved. Crew phones get it within a minute.');
   var hc=null;if(s.hours){hc={};Object.keys(s.hours).forEach(function(k){var x=s.hours[k];if(x===null)hc[k]=null;else if(x&&x[0]&&x[1])hc[k]=x});if(!Object.keys(hc).length)hc=null}
   var body={id:s.id,name:s.name,address:s.address,notes:s.notes,marks:s.marks,hours:hc,zone:s.zone||''};
   mgrCall('mgrSaveSite',body).then(function(){return s._newImg?mgrCall('mgrPhoto',s.id,s._img):true}).then(function(){
-    delete s._newImg;mgr.saving=false;mgr.dirty=false;s._isNew=false;toast('Saved. Crew phones get it within a minute.');return loadMgr();
-  }).catch(function(e){mgr.saving=false;render();toast('Could not save: '+e.message)});
+    delete s._newImg;mgr.pending--;s._isNew=false;return loadMgr();
+  }).catch(function(e){mgr.pending--;mgr.dirty=true;render();toast('Didn’t save: '+e.message+'. Tap Save again.')});
 }
 function runImport(file){
   var rd=new FileReader();
@@ -1762,7 +1768,7 @@ app.addEventListener('click',function(e){
     if(mgr.token&&mgr.me&&(w==='@owner'?mgr.me.role==='owner':mgr.me.name===w)){if(mgr.me.role!=='owner'||(w!=='@owner'&&mgr.me.zone))mgr.zone=mgr.me.zone;ui.mode='mgr';ui.tab='live';mgrFromCache();render();loadMgr().catch(function(){});return}
     if(mgr.token){mgr.token=null;mgr.me=null;mgr.d=null;lsDel('snow.mgr');lsDel('snow.mgrme')}
     ui.firstPin=false;ui.mode='mgr-login';render();if(w==='@owner')api('mgrHasPin').then(function(h){ui.firstPin=!h;render()},function(){})}
-  else if(a==='login'){var pin=(document.getElementById('pin')||{}).value;api('mgrLogin',pin,ui.mgrWho||'',lsGet('snow.zone','')).then(function(r){if(r.error){toast(r.error);return}mgr.token=r.token;mgr.me=r.me;lsSet('snow.mgr',r.token);lsSet('snow.mgrme',r.me);if(r.me.role!=='owner'||r.me.zone){mgr.zone=r.me.zone;lsSet('snow.zone',r.me.zone)}ui.mode='mgr';ui.tab='live';if(r.data&&(r.dataZone||'')===(zv()||'')){mgr.d=r.data;mgr.stale=false;mgr.loaded=Date.now();try{localStorage.setItem(mgrKey(),JSON.stringify({t:mgr.loaded,d:r.data}))}catch(e){}render();if(isDesk()&&!mgr.zone)loadAll()}else{mgrFromCache();render();loadMgr()}},function(e){toast('Could not sign in: '+e.message)})}
+  else if(a==='login'){var pin=(document.getElementById('pin')||{}).value;if(!pin){toast('Type your PIN.');return}var ot=b.textContent;b.disabled=true;b.textContent='Checking…';var unb=function(){b.disabled=false;b.textContent=ot};api('mgrLogin',pin,ui.mgrWho||'',lsGet('snow.zone','')).then(function(r){if(r.error){unb();toast(r.error);return}mgr.token=r.token;mgr.me=r.me;lsSet('snow.mgr',r.token);lsSet('snow.mgrme',r.me);if(r.me.role!=='owner'||r.me.zone){mgr.zone=r.me.zone;lsSet('snow.zone',r.me.zone)}ui.mode='mgr';ui.tab='live';if(r.data&&(r.dataZone||'')===(zv()||'')){mgr.d=r.data;mgr.stale=false;mgr.loaded=Date.now();try{localStorage.setItem(mgrKey(),JSON.stringify({t:mgr.loaded,d:r.data}))}catch(e){}render();if(isDesk()&&!mgr.zone)loadAll()}else{mgrFromCache();render();loadMgr()}},function(e){unb();toast('Could not sign in: '+e.message)})}
   else if(a==='mgr-out'){mgr.cmdShown=false;mgr.kprev=null;try{Object.keys(localStorage).forEach(function(k){if(/^snow\.mgrd\./.test(k))localStorage.removeItem(k)})}catch(e){}mgr.undo=null;mgr.undoShow=false;mgr.all=null;if(mgr.dirty){toast('Save or discard your site changes first.');return}mgr.token=null;mgr.d=null;mgr.me=null;mgr.mgrs=null;lsDel('snow.mgr');lsDel('snow.mgrme');ui.mode=me?'crew':'pick';if(me){loadCrew();sync()}render();refreshBoot()}
   else if(a==='tab'){if(mgr.dirty){toast('Save or discard your site changes first.');return}ui.tab=v;ui.sheet=null;ui.rsel={};ui.confirm=false;mgr.editing=null;ui.zoom=0;render();window.scrollTo(0,0);if(v==='live'||v==='routes')loadMgr().catch(function(){});if(v==='log')loadLog()}
   else if(a==='reboot'){data.err='';data.loaded=false;render();refreshBoot()}
@@ -1802,9 +1808,9 @@ app.addEventListener('click',function(e){
   else if(a==='shiftmove'){var to=(document.getElementById('fmv-'+bid)||{}).value;if(!to){toast('Pick who it really was.');return}fixDo({kind:'shift-move',id:bid,to:to},'Shift moved to '+to+'. Logged as a fix.')}
   else if(a==='pinset'){ui.pinFor=v;render();var pi=document.getElementById('setpin');if(pi)pi.focus()}
   else if(a==='pincancel'){ui.pinFor=null;render()}
-  else if(a==='pinsave'){var np=(document.getElementById('setpin')||{}).value||'';if(!/^\d{4,6}$/.test(np)){toast('PINs are 4 to 6 numbers.');return}b.disabled=true;mgrCall('mgrSetCrewPin',v,np).then(function(d){ui.pinFor=null;mgr.d=d;render();toast(v+'’s PIN is saved.')},function(e){b.disabled=false;toast(e.message)})}
-  else if(a==='pinreset'){if(ui.confirm!=='pin:'+v){ui.confirm='pin:'+v;toast('Tap Clear again to clear '+v+'’s PIN.');return}ui.confirm=false;mgrCall('mgrResetCrewPin',v).then(function(d){mgr.d=d;render();ui.pinFor=null;toast(v+'’s PIN is cleared. They pick a new one next time they open the app.')},function(e){toast(e.message)})}
-  else if(a==='ord-save'){var om={};[].slice.call(app.querySelectorAll('[data-ord]')).forEach(function(x){om[x.getAttribute('data-ord')]=x.value});mgrCall('mgrSetOrder',om).then(function(r){mgr.d.order=r;toast('Saved. Crew phones get it within a minute.')},function(e){toast('Could not save: '+e.message)})}
+  else if(a==='pinsave'){var np=(document.getElementById('setpin')||{}).value||'';if(!/^\d{4,6}$/.test(np)){toast('PINs are 4 to 6 numbers.');return}ui.pinFor=null;opt(function(d){d.crew.forEach(function(c){if(c.name===v)c.hasPin=true})},function(){return mgrCall('mgrSetCrewPin',v,np)},v+'’s PIN is saved.')}
+  else if(a==='pinreset'){if(ui.confirm!=='pin:'+v){ui.confirm='pin:'+v;toast('Tap Clear again to clear '+v+'’s PIN.');return}ui.confirm=false;ui.pinFor=null;opt(function(d){d.crew.forEach(function(c){if(c.name===v)c.hasPin=false})},function(){return mgrCall('mgrResetCrewPin',v)},v+'’s PIN is cleared. They pick a new one next time they open the app.')}
+  else if(a==='ord-save'){var om={};[].slice.call(app.querySelectorAll('[data-ord]')).forEach(function(x){om[x.getAttribute('data-ord')]=x.value});toast('Saved. Crew phones get it within a minute.');mgrCall('mgrSetOrder',om).then(function(r){mgr.d.order=r},function(e){toast('Didn’t save the order: '+e.message)})}
   else if(a==='syscheck'){toast('Checking…');mgrCall('mgrSystemCheck').then(function(r){mgr.check=r;render()},function(e){toast('Could not check: '+e.message)})}
   else if(a==='report'){toast('Making the report…');mgrCall('mgrReport',b.getAttribute('data-k'),v).then(function(m){toast(m)},function(e){toast('Could not send: '+e.message)})}
   else if(a==='sheet'){ui.sheet=v;render()}
@@ -1824,14 +1830,15 @@ app.addEventListener('click',function(e){
   else if(a==='mg-add'){mgr.mgrEdit=mgr.mgrEdit||mgr.mgrs.map(function(m){return {old:m.name,name:m.name,zone:m.zone,role:m.role,email:m.email,pin:''}});mgr.mgrEdit.push({old:'',name:'',zone:zv()||'',role:'manager',email:'',pin:''});render()}
   else if(a==='mg-del'){mgr.mgrEdit=mgr.mgrEdit||mgr.mgrs.map(function(m){return {old:m.name,name:m.name,zone:m.zone,role:m.role,email:m.email,pin:''}});mgr.mgrEdit.splice(+v,1);render()}
   else if(a==='mg-cancel'){mgr.mgrEdit=null;render()}
-  else if(a==='mg-save'){mgrCall('mgrSetManagers',mgr.mgrEdit||[]).then(function(l){mgr.mgrs=l;mgr.mgrEdit=null;render();toast('Managers saved. Give each one their PIN.');loadMgr()},function(e){toast(e.message)})}
+  else if(a==='mg-save'){var me0=mgr.mgrEdit||[],ms0=mgr.mgrs;mgr.mgrs=me0.filter(function(m){return m.name.trim()}).map(function(m){var o=(ms0||[]).filter(function(x){return x.name===(m.old||m.name)})[0]||{};return {name:m.name.trim(),zone:m.zone,role:m.role,email:m.email,hasPin:!!(m.pin||o.hasPin)}});mgr.mgrEdit=null;render();toast('Managers saved.');
+    mgr.pending=(mgr.pending||0)+1;mgrCall('mgrSetManagers',me0).then(function(l){mgr.pending--;mgr.mgrs=l;render();loadMgr().catch(function(){})},function(e){mgr.pending--;mgr.mgrs=ms0;mgr.mgrEdit=me0;render();toast('Didn’t save: '+e.message)})}
   else if(a==='route-menu'){ui.pickRoute=!ui.pickRoute;render()}
   else if(a==='pick-route')pickRoute(v);
   else if(a==='rt-add'){mgr.typeEdit=mgr.typeEdit||mgr.d.types.map(function(t){return {old:t,name:t}});mgr.typeEdit.push({old:'',name:''});render();var lt=document.getElementById('rt-'+(mgr.typeEdit.length-1));if(lt)lt.focus()}
   else if(a==='rt-del'){mgr.typeEdit=mgr.typeEdit||mgr.d.types.map(function(t){return {old:t,name:t}});mgr.typeEdit.splice(+v,1);render()}
   else if(a==='rt-cancel'){mgr.typeEdit=null;render()}
   else if(a==='rt-save'){var tl=(mgr.typeEdit||[]).filter(function(x){return x.name.trim()});var sn={};if(tl.some(function(x){var k=x.name.trim().toLowerCase();if(sn[k])return true;sn[k]=1})){toast('Two route types have the same name.');return}
-    mgrCall('mgrSetTypes',tl,zv()).then(function(d){mgr.d=d;mgr.typeEdit=null;render();toast('Route types saved.')},function(e){toast('Could not save: '+e.message)})}
+    var zt=zv();mgr.typeEdit=null;opt(function(d){var ren={};tl.forEach(function(x){if(x.old&&x.old!==x.name.trim())ren[x.old]=x.name.trim()});d.types=tl.map(function(x){return x.name.trim()});d.routes.forEach(function(r){if(ren[r.type])r.type=ren[r.type]})},function(){return mgrCall('mgrSetTypes',tl,zt)},'Route types saved.')}
   else if(a==='hrs-copy'){var hs=mgr.editing;if(!hs)return;hs.hours=hs.hours||{};var mo=hs.hours[1];[2,3,4,5].forEach(function(d){if(mo===undefined)delete hs.hours[d];else hs.hours[d]=mo===null?null:mo.slice()});mgr.dirty=true;render()}
   else if(a==='hrs-clear'){if(mgr.editing){mgr.editing.hours=null;mgr.dirty=true;render()}}
   else if(a==='edit-site'){var es=msiteById(bid);if(es){mgr.editing=JSON.parse(JSON.stringify(es));ui.mark=null;ui.zoom=0;ui.tool='s';render();window.scrollTo(0,0)}}
@@ -1839,12 +1846,13 @@ app.addEventListener('click',function(e){
   else if(a==='add-site'){mgr.editing={id:'s'+uid(),name:'New site',address:'',notes:'',marks:[],hours:null,photo:'',zone:zv()||'',_isNew:true};mgr.dirty=true;render();var fn=document.getElementById('f-name');if(fn){fn.focus();fn.select()}}
   else if(a==='discard'){var dsrc=mgr.editing&&msiteById(mgr.editing.id);mgr.dirty=false;mgr.editing=dsrc?JSON.parse(JSON.stringify(dsrc)):null;render()}
   else if(a==='save-site')saveSite();
-  else if(a==='del-site'){var ds=mgr.editing;if(!ds)return;if(ui.confirm!=='del'){ui.confirm='del';render();return}ui.confirm=false;if(ds._isNew){mgr.editing=null;mgr.dirty=false;render();return}mgrCall('mgrDeleteSite',ds.id).then(function(){mgr.editing=null;mgr.dirty=false;toast('Site deleted.');return loadMgr()},function(e){toast('Could not delete: '+e.message)})}
+  else if(a==='del-site'){var ds=mgr.editing;if(!ds)return;if(ui.confirm!=='del'){ui.confirm='del';render();return}ui.confirm=false;if(ds._isNew){mgr.editing=null;mgr.dirty=false;render();return}mgr.editing=null;mgr.dirty=false;opt(function(d){d.sites=(d.sites||[]).filter(function(x){return x.id!==ds.id});d.routes=d.routes.filter(function(r){return r.site!==ds.id})},function(){return mgrCall('mgrDeleteSite',ds.id).then(function(){return loadMgr()})},'Site deleted.')}
   else if(a==='crew-add'){mgr.crewEdit=(mgr.crewEdit||zoneCrew());mgr.crewEdit.push({name:'',active:true,equip:''});render();var last=document.getElementById('cr-'+(mgr.crewEdit.length-1));if(last)last.focus()}
   else if(a==='crew-del'){mgr.crewEdit=(mgr.crewEdit||zoneCrew());mgr.crewEdit.splice(+v,1);render()}
   else if(a==='crew-cancel'){mgr.crewEdit=null;render()}
   else if(a==='crew-save'){var cl=(mgr.crewEdit||[]).filter(function(c){return c.name.trim()});var seen={},dup=cl.some(function(c){var k=c.name.trim().toLowerCase();if(seen[k])return true;seen[k]=1});if(dup){toast('Two people have the same name. Add a last initial to tell them apart.');return}
-    mgrCall('mgrSetCrew',cl,zv()).then(function(d){mgr.d=d;mgr.crewEdit=null;render();toast('Crew saved.')},function(e){toast('Could not save crew: '+e.message)})}
+    var zc=zv(),zn=mgr.d.zone;mgr.crewEdit=null;opt(function(d){var old={};d.crew.forEach(function(c){old[c.name]=c});d.crew=d.crew.filter(function(c){return c.zone!==zn}).concat(cl.map(function(c){var o=old[c.old||c.name]||{};return {name:c.name.trim(),active:c.active!==false,zone:zn,helping:o.helping||'',equip:c.equip||'',hasPin:!!o.hasPin,team:c.team||'',shop:!!c.shop,routeOnly:!!o.routeOnly}}));
+      cl.forEach(function(c){if(c.old&&c.old!==c.name.trim()){d.routes.forEach(function(r){if(r.crew===c.old)r.crew=c.name.trim()});d.live.forEach(function(l){if(l.crew===c.old)l.crew=c.name.trim()})}})},function(){return mgrCall('mgrSetCrew',cl,zc)},'Crew saved.')}
   else if(a==='import-drive'){mgr.driveImport=true;render();mgrCall('mgrImportDrive').then(function(r){mgr.driveImport=false;toast(r.left?'Added '+r.added+' sites. '+r.left+' still to go: tap Import from Google Drive again to finish.':(r.added?'Added '+r.added+' sites. All '+r.total+' are in.':'All '+r.total+' sites were already imported.'));return loadMgr()},function(e){mgr.driveImport=false;render();toast(e.message)})}
   else if(a==='start-storm'){var nm=(document.getElementById('st-name')||{}).value||'',zs=zv();ui.confirm=false;opt(function(d){d.storm={id:'',name:nm||(zs+' snow event'),start:Date.now()};var zi=zinfo(d);zi.storm=d.storm},function(){return mgrCall('mgrStartStorm',nm,zs)},'Snow event started. Crew clock-ins now count toward it.')}
   else if(a==='ask-endstorm'){ui.confirm='endstorm';render()}
@@ -1878,10 +1886,10 @@ app.addEventListener('change',function(e){
   var t=e.target;
   if(t.id==='v-photo'){addProof(t.files&&t.files[0]);t.value='';return}
   if(t.id==='v-saltu'||t.hasAttribute('data-svc')){workDraft();if(t.id==='v-saltu')render();return}
-  if(t.hasAttribute('data-assign')){var id=t.getAttribute('data-assign'),to=t.value,T=ui.rtype;var s=msiteById(id);mgrCall('mgrAssign',id,to,null,T,mgr.tempMode,zv()).then(function(d){mgr.d=d;render();toast(to?(s?s.name:'Site')+' is on '+to+'’s '+T+' route.':(s?s.name:'Site')+' is off the '+T+' route.')},function(err){toast('Could not move: '+err.message);loadMgr()});return}
+  if(t.hasAttribute('data-assign')){var id=t.getAttribute('data-assign'),to=t.value,T=ui.rtype,tm=mgr.tempMode,za=zv();var s=msiteById(id);opt(function(){localMove([id],to,null,T,tm)},function(){return mgrCall('mgrAssign',id,to,null,T,tm,za)},to?(s?s.name:'Site')+' is on '+to+'’s '+T+' route.':(s?s.name:'Site')+' is off the '+T+' route.');return}
   if(t.hasAttribute('data-zonesel')){setZone(t.value);return}
   if(t.hasAttribute('data-help')){var hw=t.getAttribute('data-help'),hz=t.value,zh2=zv();opt(function(d){d.crew.forEach(function(c){if(c.name===hw)c.helping=hz});(d.live||[]).forEach(function(l){if(l.crew===hw)l.helping=hz})},function(){return mgrCall('mgrHelp',hw,hz,zh2)},hz?hw+' is helping '+hz+' this event. Their phone shows it.':hw+' is back in their own zone.');return}
-  if(t.hasAttribute('data-sitezone')){var sid=t.getAttribute('data-sitezone'),sz=t.value;mgrCall('mgrSiteZone',sid,sz).then(function(){var x=msiteById(sid);if(x)x.zone=sz;toast((x?x.name:'Site')+(sz?' is in '+sz+'.':' has no zone.'))},function(err){toast(err.message)});return}
+  if(t.hasAttribute('data-sitezone')){var sid=t.getAttribute('data-sitezone'),sz=t.value,x=msiteById(sid),wz=x?x.zone:'';if(x)x.zone=sz;toast((x?x.name:'Site')+(sz?' is in '+sz+'.':' has no zone.'));mgrCall('mgrSiteZone',sid,sz).catch(function(err){if(x)x.zone=wz;render();toast('Didn’t save: '+err.message)});return}
   if(t.hasAttribute('data-mg')){mgr.mgrEdit=mgr.mgrEdit||mgr.mgrs.map(function(m){return {old:m.name,name:m.name,zone:m.zone,role:m.role,email:m.email,pin:''}});var mi=+t.getAttribute('data-mg'),mk=t.getAttribute('data-k');mgr.mgrEdit[mi][mk]=t.value;if(mk==='role'||!document.querySelector('[data-act="mg-save"]'))render();return}
   if(t.id==='f-zone'&&mgr.editing){mgr.editing.zone=t.value;if(!mgr.dirty){mgr.dirty=true;render()}return}
   if(t.hasAttribute('data-active')){var who=t.getAttribute('data-active'),rt=t.value,za2=zv();opt(function(d){d.active[who]=rt},function(){return mgrCall('mgrSetActive',who,rt,za2)},rt?who+' is on the '+rt+' route. Their phone switches within a minute.':who+' has no route set.');return}
@@ -1955,7 +1963,8 @@ document.addEventListener('paste',function(e){if(!editing()||!mgr.editing||!e.cl
 window.addEventListener('beforeunload',function(e){if(mgr.dirty||(crew.queue&&crew.queue.length)){e.preventDefault();e.returnValue=''}});
 
 /* ---------- start ---------- */
-function refreshBoot(){api('boot').then(function(b){data.crew=b.crew;data.crewZones=b.crewZones||[];data.managers=b.managers||[];data.zones=b.zones||[];data.loaded=true;if(me&&b.crew.indexOf(me)<0){lsDel('snow.me');me=null;ui.mode='pick'}render()},function(e){data.loaded=true;data.err=String(e&&e.message||e);render()})}
+(function(){var b=lsGet('snow.boot',null);if(b&&b.crew){data.crew=b.crew;data.crewZones=b.crewZones||[];data.managers=b.managers||[];data.zones=b.zones||[];data.loaded=true}})();   // names show at once; the fresh list follows
+function refreshBoot(){api('boot').then(function(b){lsSet('snow.boot',b);data.crew=b.crew;data.crewZones=b.crewZones||[];data.managers=b.managers||[];data.zones=b.zones||[];data.loaded=true;if(me&&b.crew.indexOf(me)<0){lsDel('snow.me');me=null;ui.mode='pick'}render()},function(e){data.loaded=true;data.err=String(e&&e.message||e);render()})}
 if(me){loadCrew();if(!window.__skipPin&&!lsGet('snow.tok.'+me,'')){askPin()}else{ui.mode='crew';render();sync();prefetch(crew.route)}}else if(mgr.token&&mgr.me){if(mgr.me.role!=='owner')mgr.zone=mgr.me.zone;ui.mode='mgr';ui.tab='live';mgrFromCache();render();loadMgr().catch(function(){})}else render();
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 refreshBoot();
