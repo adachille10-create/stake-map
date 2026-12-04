@@ -777,7 +777,7 @@ button,[data-act]{transition:transform .08s ease-out,filter .08s ease-out}
 </style></head><body>
 <div id="app" class="app"><div class="placeholder">Loading…</div></div>
 <script>(function(){
-var WANT_VER='2026-12-03.3'; // must match APP_VERSION in Code.gs
+var WANT_VER='2026-12-04.1'; // must match APP_VERSION in Code.gs
 'use strict';
 /* ---------- server bridge ---------- */
 function api(fn){var args=[].slice.call(arguments,1);return new Promise(function(res,rej){
@@ -795,7 +795,9 @@ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
-function mapsUrl(a){return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(a)}
+/** Directions: to the site's checked map point when it has one (the address text alone can send Google Maps to the
+    same street in another town, e.g. Ridge Rd. in Irondequoit instead of Greece). */
+function mapsUrl(a){if(a&&typeof a==='object'){if(+a.lat&&+a.lng)return 'https://www.google.com/maps/dir/?api=1&destination='+(+a.lat)+','+(+a.lng);a=a.address}return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(a||'')}
 function clock(t){return t?new Date(t).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}):''}
 function dur(ms){var m=Math.max(0,Math.floor(ms/60000));return Math.floor(m/60)+'h '+('0'+m%60).slice(-2)+'m'}
 function mins(ms){return Math.max(0,Math.round(ms/60000))+' min'}
@@ -1119,7 +1121,7 @@ function crewSiteHTML(s){
   var i=crew.route.indexOf(s),vs=visitsFor(s.id),ov=openVisit(),done=vs.filter(function(v){return v.stop});
   var h=crewHeader()+'<div class="detail" style="margin-top:12px"><div><button class="back" style="display:block" data-act="back">‹ All stops</button>';
   h+='<div class="d-title"><span class="rt" style="padding:4px 8px">#'+(i+1)+'</span><h2>'+esc(s.name)+'</h2></div><p class="addr">'+esc(s.address)+'</p>'+(plowInfo(s.id)?'<p class="plowline '+plowInfo(s.id).c+'">'+esc(plowInfo(s.id).l)+'</p>':'')+(hoursNow(s)?'<div style="margin-top:6px">'+hoursChip(s)+'</div>':'');
-  h+='<div class="actions"><a class="btn" href="'+mapsUrl(s.address)+'" target="_blank" rel="noopener">Directions</a><span class="cnt" style="align-self:center">'+stakeText(nK(s,'s'),nK(s,'f'))+'</span></div></div>';
+  h+='<div class="actions"><a class="btn" href="'+mapsUrl(s)+'" target="_blank" rel="noopener">Directions</a><span class="cnt" style="align-self:center">'+stakeText(nK(s,'s'),nK(s,'f'))+'</span></div></div>';
   // action card
   h+='<div class="card">';
   if(!crew.shift&&!crew.shop)h+='<div class="work"><p class="note" style="margin:0">Clock in first, then start this site.</p><button class="btn big go" data-act="clockin">On site · Clock in</button></div>';
