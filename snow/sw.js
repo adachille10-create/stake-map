@@ -1,6 +1,10 @@
-// Keeps the app opening even with no signal. Version 9064b3c66d
-var C='snow-9064b3c66d',SHELL=['./','index.html','manifest.json','icon-192.png','apple-touch-icon.png'];
-self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(SHELL)}).then(function(){return self.skipWaiting()}))});
-self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==C}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
-self.addEventListener('fetch',function(e){var r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
-  e.respondWith(fetch(r).then(function(res){var cp=res.clone();caches.open(C).then(function(c){c.put(r,cp)});return res}).catch(function(){return caches.match(r,{ignoreSearch:true}).then(function(m){return m||caches.match('index.html')})}))});
+/* Snow Route moved to https://trimlinesnow.github.io/ (Dec 2026). This replaces the old offline copy on phones:
+   it clears the old saved app, removes itself, and sends any open Snow Route page to the new address. */
+self.addEventListener('install', function () { self.skipWaiting(); });
+self.addEventListener('activate', function (e) {
+  e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.map(function (n) { return caches.delete(n); })); })
+    .then(function () { return self.registration.unregister(); })
+    .then(function () { return self.clients.matchAll({ type: 'window' }); })
+    .then(function (cs) { cs.forEach(function (c) { try { c.navigate('https://trimlinesnow.github.io/'); } catch (x) {} }); }));
+});
+self.addEventListener('fetch', function (e) { if (e.request.mode === 'navigate') e.respondWith(Response.redirect('https://trimlinesnow.github.io/', 302)); });
